@@ -1,0 +1,48 @@
+.mural{
+ --grafite:#202c33;--joao:#62e6bf;--mayara:#ff9dbf;
+ width:min(55vw,910px);height:min(67dvh,635px);
+ container-type:inline-size;display:flex;gap:2.15%;overflow:hidden;position:relative;
+ color:#f2faf8;font-family:"Segoe UI",Arial,sans-serif;
+ mask-image:linear-gradient(transparent,#000 8% 92%,transparent)
+}
+.mural button{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.mural:has(:focus-visible){box-shadow:inset 0 0 0 2px #50dbaa}
+.mural .trilha{flex:1;min-width:0;align-self:flex-start;animation:subir var(--tempo) linear var(--inicio) infinite}
+@keyframes subir{to{transform:translateY(-50%)}}
+.mural .grupo{
+ display:grid;gap:2.15cqw;padding:0 clamp(6px,1cqw,11px) 2.15cqw
+}
+/* O recuo preserva as três colunas e deixa espaço para a ponta dos balões. */
+.mural article{
+ position:relative;box-sizing:border-box;padding:1cqw 1.55cqw;
+ background:var(--grafite);border-radius:12px;box-shadow:0 2px 3px #0004;
+ font-size:clamp(16px,2cqw,21px);line-height:1.35;overflow-wrap:anywhere
+}
+.mural article:nth-child(4n+2),.mural .trilha:nth-child(3) article:nth-child(4n+3){padding-block:1.45cqw}
+.mural .esquerda{border-top-left-radius:0;margin-right:5%}
+.mural .direita{border-top-right-radius:0;margin-left:5%}
+.mural article::before{
+ content:"";position:absolute;top:0;right:calc(100% - 1px);width:clamp(6px,1cqw,11px);
+ height:1.3em;background:var(--grafite);clip-path:polygon(0 0,100% 0,100% 58%,5% 10%)
+}
+.mural .direita::before{left:calc(100% - 1px);transform:scaleX(-1)}
+.mural b{display:block;font-size:.84em;color:var(--mayara);margin-bottom:.32em;font-weight:600}
+.mural .direita b{color:var(--joao)}
+.mural .linha{display:flex;align-items:flex-end;justify-content:space-between;gap:.4em}
+.mural svg{flex:none;margin-bottom:.339em;height:.672em;width:1.12em;stroke:#53bdeb;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.mural[data-pausa=true] .trilha{animation-play-state:paused}
+@media(max-width:1100px){.mural{width:82vw;height:min(80dvh,57vw)}}
+@media(max-width:700px){
+ .mural{height:78dvh;width:96vw;gap:1.5%}
+ .mural article,.mural .trilha article:nth-child(n){
+   padding:6px 6px;font-size:clamp(12px,3.5cqw,16px)
+ }
+ .mural .trilha article:nth-child(even){padding-block:8px}
+ .mural .esquerda,.mural .direita{margin:0}
+ .mural b{font-size:.92em}
+}
+@media(prefers-reduced-motion:reduce){
+ .mural{overflow:auto;mask-image:none}
+ .mural .trilha{animation:none}
+ .mural .grupo[aria-hidden=true],.mural button{display:none}
+}

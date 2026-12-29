@@ -1,0 +1,33 @@
+.galeria{
+  --vermelho:#ff3442;--creme:#fff7da;
+  /* Tempo de abertura e intervalo entre bilhetes */
+  --abrir:350ms;--intervalo:95ms;
+  font:normal min(15vw,17svh) Anton,sans-serif;
+  text-align:center
+}
+.galeria button{display:block;width:100%;font:inherit;background:none;border:0;padding:0;color:var(--vermelho);cursor:pointer;transition:color .2s;touch-action:manipulation}
+.galeria button:focus-visible{outline:2px dashed var(--creme)}
+.galeria [aria-expanded=true]{color:var(--creme);position:relative;z-index:1}
+.titulo{display:block;position:relative;line-height:1.28;white-space:nowrap}
+.espaco{display:block;position:relative;height:0;overflow:hidden;transition:height var(--abrir) cubic-bezier(.2,.75,.2,1)}
+.galeria [aria-expanded=true] .espaco{height:1.92em}
+.pilha{position:absolute;bottom:.08em;left:50%;width:2.12em;height:1.57em;transform:translateX(-50%)}
+.pilha img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;transform:translateY(125%);transition:transform .3s}
+.galeria [aria-expanded=true] img{transform:translateY(calc(var(--j)*.058em)) rotate(calc(-7deg + var(--j)*5deg));transition-delay:calc(var(--j)*115ms)}
+.queda{position:absolute;left:50%;top:50%;pointer-events:none;opacity:0;animation:cair .65s calc(260ms + var(--j)*var(--intervalo)) both}
+.queda span{position:absolute;transform:translate(-50%,-50%);font:500 max(11px,.112em)/1.25 Arial,sans-serif;color:var(--creme);background:#191819;border:1px solid #766d62;border-radius:4em;padding:.46em .95em;box-shadow:0 3px 7px #0004}
+@keyframes cair{
+  0%{transform:translate(0,-1.5em) scale(.4);opacity:0}
+  24%{opacity:1}
+  70%{transform:translate(var(--x),calc(var(--y) + .08em)) rotate(var(--r));opacity:1}
+  85%{transform:translate(var(--x),calc(var(--y) - .04em)) rotate(var(--r))}
+  100%{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:1}
+}
+@media(max-width:600px),(max-height:520px){
+  .queda{font-size:1.35em}
+  .queda span{padding:.3em .55em}
+}
+@media(prefers-reduced-motion:reduce){
+  .galeria *{transition:none!important;animation:none!important}
+  .queda{opacity:1;transform:translate(var(--x),var(--y)) rotate(var(--r))}
+}

@@ -1,0 +1,132 @@
+     1	src/Abr/Aniversário da Cecília.jpeg
+     2	src/Abr/Casamento que fomos.jpeg
+     3	src/Abr/Chamada de vídeo e saudades, coloque no fim do mês 2.jpeg
+     4	src/Abr/Chamada de vídeo e saudades, coloque no fim do mês.jpeg
+     5	src/Abr/Devoradores de estrelas 07.jpg
+     6	src/Abr/Dia de academia.jpeg
+     7	src/Abr/Dia do banho de piscina.jpeg
+     8	src/Abr/Filme do Michael Jackson foto caracterizados.jpeg
+     9	src/Abr/Filme do Michael Jackson.jpeg
+    10	src/Abr/Juntos no Show.jpeg
+    11	src/Abr/Mensagem que mandei pra ela, porque ela estava me apressando para o filme e cheguei primeiro.jpeg
+    12	src/Abr/Michael Jackson 08.jpg
+    13	src/Abr/Overcooked.jpg
+    14	src/Abr/Pós Devoradores de Estrelas.jpeg
+    15	src/Abr/Show do Alok.jpeg
+    16	src/Abr/Super maria Galaxy 06.jpg
+    17	src/Abr/The sims 3.webp
+    18	src/Ago/Coyote vs Acme 15.jpg
+    19	src/Ago/FFoto pós filme do Homem aranha.jpeg
+    20	src/Ago/Fomatura do João 1.jpeg
+    21	src/Ago/Fomatura do João 2.jpeg
+    22	src/Ago/Fomatura do João 3.jpeg
+    23	src/Ago/Fomatura do João 4.jpeg
+    24	src/Ago/Fomatura do João 5.jpeg
+    25	src/Ago/Fomatura do João 6.jpeg
+    26	src/Ago/Fomatura do João 7.jpeg
+    27	src/Ago/Formatura antes x depos (antes).jpeg
+    28	src/Ago/Formatura antes x depos (depois).jpeg
+    29	src/Ago/Homem aranha um novo dia 13.jpg
+    30	src/Ago/Insaciável 14.jpg
+    31	src/Ago/No filme Insaciavel.jpeg
+    32	src/Ago/Pizza oós o filme.jpeg
+    33	src/Ago/Saída no dia dos pais.jpeg
+    34	src/Dez/Dia de piscina.jpeg
+    35	src/Dez/Formatura da Olívia.jpeg
+    36	src/Dez/Fotinhas de Natal 01.jpeg
+    37	src/Dez/Fotinhas de Natal 02.jpeg
+    38	src/Dez/Fotinhas de Natal 03.jpeg
+    39	src/Dez/Fotinhas de Natal 04.jpeg
+    40	src/Dez/Vingadores doomsday 22.png
+    41	src/Fev/A empregada 02.jpg
+    42	src/Fev/Antes de ir embora do primeiro filnal de smana 2.jpeg
+    43	src/Fev/Antes de ir embora do primeiro filnal de smana.jpeg
+    44	src/Fev/Conhecendo meus pais dia 17-02.jpeg
+    45	src/Fev/Dia do baile de Máscara.jpeg
+    46	src/Fev/Ficou viciada no Muse Dash.jpeg
+    47	src/Fev/Foto com a cenourinha na casa do jhonata.jpeg
+    48	src/Fev/Morro dos ventos uivantes 03.jpg
+    49	src/Fev/Primata 01.webp
+    50	src/Fev/Trocando fotinhas carinhosas e se conhecendo.jpeg
+    51	src/Jul/Almoço Seu Texas.jpeg
+    52	src/Jul/Aniverssário da Olívia.jpeg
+    53	src/Jul/Comemorar aprovação do TCC dela Ela.jpeg
+    54	src/Jul/Comemorar aprovação do TCC dela nós.jpeg
+    55	src/Jul/Ela pescando.jpeg
+    56	src/Jul/Eu pescando.jpeg
+    57	src/Jul/Fotinha.jpeg
+    58	src/Jul/Jogo do Brasil juntos.jpeg
+    59	src/Jul/Toy Store_5 12.jpg
+    60	src/Jun/Aniversário e jogo do Brasil.jpeg
+    61	src/Jun/Aniversário em Teresina 2.jpeg
+    62	src/Jun/Aniversário em Teresina.jpeg
+    63	src/Jun/Brasil e marrocos.jpeg
+    64	src/Jun/Dia dos namorados.jpeg
+    65	src/Jun/Eu me despedindo de Codó e do Vegeta.jpeg
+    66	src/Jun/Noite do dia dos namorados.jpeg
+    67	src/Jun/Segundo show juntos.jpeg
+    68	src/Jun/Todo mundo em pânico_6 11.jpg
+    69	src/Mai/16-05 foto.jpeg
+    70	src/Mai/Castle Crashers.avif
+    71	src/Mai/Crash Bash.jpg
+    72	src/Mai/Festa fantasia Shrek Humano e fiona 03-05.jpeg
+    73	src/Mai/Foto com o goku da carreta furacão.jpeg
+    74	src/Mai/Fotos aleatórias dia 10 2.jpeg
+    75	src/Mai/Fotos aleatórias dia 10.jpeg
+    76	src/Mai/Jogos pós o filme, foi antes da pizza.jpeg
+    77	src/Mai/O diabo veste prada_2 09.jpg
+    78	src/Mai/Obsessão 10.jpg
+    79	src/Mai/Pizza pós o filme.jpeg
+    81	src/Mai/Tomamos vinho a noite, final do mês.jpeg
+    82	src/Mar/20-03 01.jpeg
+    83	src/Mar/20-03 02.jpeg
+    84	src/Mar/21-03 01.jpeg
+    85	src/Mar/21-03 02.jpeg
+    86	src/Mar/Artes de massinha em codó 2.jpeg
+    87	src/Mar/Artes de massinha em codó 3.jpeg
+    88	src/Mar/Artes de massinha em codó 4.jpeg
+    89	src/Mar/Artes de massinha em codó 5.jpeg
+    90	src/Mar/Artes de massinha em codó.jpeg
+    91	src/Mar/Casamento_sangrento_2 05.jpg
+    92	src/Mar/Codó 02.jpeg
+    93	src/Mar/Codó 1.jpeg
+    94	src/Mar/Dia que vimos Pânico 7 e a foto que ela robou de mim e apegou na geladeira.jpeg
+    95	src/Mar/Foto de 08-03, feliz dia da minha mulher.jpeg
+    96	src/Mar/Goof Troop.jpg
+    97	src/Mar/O que comemos em 08-03.jpeg
+    99	src/Mar/Oiko café depois do implanom.jpeg
+   100	src/Mar/Overcooked 2.avif
+   101	src/Mar/Quebra-cabeça.png
+   102	src/Mar/panico_7 04.jpg
+   103	src/Nov/Aniverssário do João.jpeg
+   104	src/Nov/Bolo.jpeg
+   105	src/Nov/Cara de barro 19.jpg
+   106	src/Nov/Eu sou o Rocky 20.jpg
+   107	src/Nov/Festa internato 01.jpeg
+   108	src/Nov/Festa internato 02.jpg
+   109	src/Nov/Festa internato 03.jpg
+   110	src/Nov/Festa internato 04.jpg
+   111	src/Nov/Festa internato 05.jpg
+   112	src/Nov/Festa internato 06.jpg
+   113	src/Nov/Festa internato 07.jpeg
+   114	src/Nov/Jogos vorazes 21.jpg
+   115	src/Nov/O bosque Selvagem 18.jpg
+   116	src/Nov/Sushi.jpeg
+   117	src/Out/Caça kids.jpeg
+   118	src/Out/Dia de Vôlei.jpeg
+   119	src/Out/Ela dirigindo.jpeg
+   120	src/Out/Florzinha para combinar com o vestido no dia do Verity.jpeg
+   121	src/Out/Foto com Edredom.jpeg
+   122	src/Out/Foto enquanto Olívia brincava.jpeg
+   123	src/Out/Foto no BK.jpeg
+   124	src/Out/Foto no Cartaz do Verity.jpeg
+   125	src/Out/Stardew-Valley.webp
+   126	src/Out/Treinos com a Olívia.jpeg
+   127	src/Out/Verity 17.jpg
+   128	src/Set/Churras dia 18 com os amigos.jpeg
+   129	src/Set/Dia de zoobotânico 2.jpeg
+   130	src/Set/Dia de zoobotânico.jpeg
+   131	src/Set/Foto com a Cenourinha.jpeg
+   132	src/Set/Homenagem em Codó.jpeg
+   133	src/Set/Resident Evil 16.jpg
+   134	src/Set/unravel-two.jpg

@@ -1,0 +1,9 @@
+.tunel {background:var(--fundo,#000);height:calc(100dvh + var(--curso))}
+.tunel .palco {position:sticky;top:0;height:100dvh;overflow:clip;perspective:900px}
+.tunel img {position:absolute;top:50%;left:50%;object-fit:cover;aspect-ratio:9/11;transform-origin:center;will-change:transform,opacity}
+@media(prefers-reduced-motion:reduce){
+ .tunel {height:auto}
+ .tunel .palco {position:static;height:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(42vw,260px),1fr));gap:1rem;padding:1rem;perspective:none}
+ .tunel img {position:static;width:100%!important;transform:none!important;opacity:1!important;will-change:auto}
+ .tunel img[aria-hidden] {display:none}
+}

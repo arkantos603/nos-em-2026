@@ -1,0 +1,24 @@
+.maquina { overflow-wrap: anywhere }
+.mq-ativa, .mq-lista { color: var(--destaque, #705deb) }
+.mq-ativa::after {
+  content: '';
+  display: inline-block;
+  vertical-align: -.24em;
+  width: .115em;
+  height: 1.08em;
+  margin-left: .05em;
+  background: currentColor;
+  animation: mq-piscar var(--piscar, 800ms) steps(1) infinite;
+}
+@keyframes mq-piscar { 50% { opacity: 0 } }
+.mq-lista {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .maquina .mq-ativa { display: none }
+  .mq-lista { position: static; clip-path: none; width: auto; height: auto }
+}
