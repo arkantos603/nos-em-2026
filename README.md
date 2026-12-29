@@ -10,6 +10,12 @@ Abra o endereço local indicado pelo Vite. Para verificar os tipos e compilar
     npx tsc
     npm run build
 
+## Deploy
+
+Cada push para `main` inicia o workflow do GitHub Actions, que compila o site e publica `dist/` no GitHub Pages. O deploy também pode ser iniciado manualmente pela aba **Actions**.
+
+Site: https://arkantos603.github.io/nos-em-2026/
+
 ## Edição
 
 - story.ts contém os IDs das imagens, as mensagens, os 22 filmes em ordem e a carta. Veja fotos.txt para consultar os arquivos de origem. A pasta public/f reúne as imagens convertidas para WebP.
